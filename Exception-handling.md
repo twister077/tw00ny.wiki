@@ -32,3 +32,4 @@ if __name__=='__main__':
     config.add_view(exception_view, context=Exception)
 ```
 
+You can stack different decorators on top of the wrapper decorator of tw00ny.
