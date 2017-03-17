@@ -9,7 +9,6 @@ Here is the example:
 ```
 # -*- mode: python -*-
 
-# <<< START ADDED PART    
 from PyInstaller.building.build_main import Analysis, PYZ, EXE, COLLECT, BUNDLE, TOC
 
 
@@ -37,8 +36,7 @@ def collect_pkg_data(package, include_py_files=False, subdir=None):
 
     return data_toc
 
-pkg_data = collect_pkg_data('<appname>')  # <<< Put the name of your package here
-# <<< END ADDED PART    
+pkg_data = collect_pkg_data('<appname>')  # <<< Put the name of your package here  
 
 block_cipher = None
 
