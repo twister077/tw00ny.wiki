@@ -13,6 +13,7 @@ But you can stack the regular decorator on top of the tw00ny wrapper decorator:
 import logging
 logging.basicConfig(filename='oeecockpit.log', level=logging.DEBUG)
 
+...
 
 @view_config(context=Exception)
 @wrapper(view='templates/exception.html',dbs=[dbmain, dbSinbad])
@@ -23,6 +24,7 @@ def exception_view(context, request):
                 context=context)   
 
 if __name__=='__main__':
+    ...
     config.add_view(exception_view, context=Exception)
 ```
 
