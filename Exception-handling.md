@@ -7,6 +7,8 @@ In tw00ny we use a wrapper decorator on all views:
 @wrapper(view='templates/index.html')
 `
 
+But you can stack the regular decorator on top of the tw00ny wrapper decorator:
+
 ```
 import logging
 logging.basicConfig(filename='oeecockpit.log', level=logging.DEBUG)
