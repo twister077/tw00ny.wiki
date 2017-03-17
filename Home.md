@@ -5,7 +5,7 @@ You can use [PyInstaller](http://www.pyinstaller.org/) for this.
 
 This example spec file is based on: http://stackoverflow.com/a/36160856/4162778
 
-Here is an example:
+Here is the example:
 ```
 # -*- mode: python -*-
 
