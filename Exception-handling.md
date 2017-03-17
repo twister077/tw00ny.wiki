@@ -7,7 +7,7 @@ In tw00ny we use a wrapper decorator on all views:
 @wrapper(view='templates/index.html')
 `
 
-But you can stack the regular decorator on top of the tw00ny wrapper decorator:
+Normally you would use a config_view decorator. But you can stack the regular decorator on top of the tw00ny wrapper decorator:
 
 ```
 import logging
@@ -27,7 +27,4 @@ if __name__=='__main__':
     ...
     config.add_view(exception_view, context=Exception)
 ```
-
-
-Normally you would use a config_view decorator.
 
