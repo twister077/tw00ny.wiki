@@ -71,11 +71,10 @@ coll = COLLECT(exe,
                name='<appname>')
 ```
 
-After running PyInstaller with the spec file (pyinstaller.exe tw00ny.spec) just copy the following folders/files to the root of the PyInstaller dist-folder:
+After running PyInstaller with the spec file (pyinstaller.exe tw00ny.spec) just copy the following folders to the root of the PyInstaller dist-folder:
 * gluon
 * static
 * templates
-* wrapper.py/wrapper.pyc
 
 
 
