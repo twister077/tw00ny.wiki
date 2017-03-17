@@ -36,12 +36,12 @@ def collect_pkg_data(package, include_py_files=False, subdir=None):
 
     return data_toc
 
-pkg_data = collect_pkg_data('<appname>')  # <<< Put the name of your package here  
+pkg_data = collect_pkg_data('<appname>')
 
 block_cipher = None
 
 a = Analysis(['<main python file to analyse>'],
-             pathex=['<path to app>'],
+             pathex=['<path to main python file>'],
              binaries=None,
              datas=[],
              hiddenimports=[],
